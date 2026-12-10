@@ -8,8 +8,8 @@
 - 이 폴더의 리뉴얼본은 **기존 사이트를 통째로 교체**하는 것이 목표
 - 기존 사이트에서 그대로 가져온 것 (빠뜨리면 안 됨)
   - 네이버 사이트 인증 메타태그 `naver-site-verification` (index.html `<head>`)
-  - 문의 폼: Formspree 안 씀. `netlify/functions/contact.mjs`가 Resend API로 laicaicompany@gmail.com 에 발송 (App.jsx `CONFIG.formEndpoint` = `/.netlify/functions/contact`)
-    - Netlify 환경변수 `RESEND_API_KEY` · `CONTACT_FROM_EMAIL`(noreply@laicaicompany.net) · `CONTACT_TO_EMAIL`(laicaicompany@gmail.com) — laicaicompany.net 사이트(laicaicorp)와 같은 값
+  - 문의 폼: Formspree 안 씀. `netlify/functions/contact.mjs`가 Resend API로 jonaskim@laicaicompany.com 에 발송 (2026-12-10 변경, 수신 주소는 contact.mjs에 고정) (App.jsx `CONFIG.formEndpoint` = `/.netlify/functions/contact`)
+    - Netlify 환경변수 `RESEND_API_KEY` · `CONTACT_FROM_EMAIL`(noreply@laicaicompany.net) — laicaicompany.net 사이트(laicaicorp)와 같은 값. `CONTACT_TO_EMAIL`은 더 이상 쓰지 않음
     - 기존 laicaicompany.net 과 같은 구조: JSON 전송, 숨김칸 `honeypot`이 채워진 요청은 봇으로 보고 버림
   - `logo.png`, `og-image.png`, `robots.txt`, `sitemap.xml`
   - 도메인 laicaicompany.com 연결은 Netlify 쪽 설정이므로 건드리지 않음
@@ -40,7 +40,7 @@ site/                    ← 배포 폴더. 이 폴더 전체를 Netlify에 올�
 
 ## 4. 배포 후 꼭 확인할 것
 - [ ] PC와 휴대폰에서 첫 화면 영상이 나오는지 (PC는 가로 `hero.mp4`, 세로 화면은 `hero-mobile.mp4`가 자동으로 나옴)
-- [ ] 문의 폼 테스트 1건 → laicaicompany@gmail.com 에 들어오는지 (안 오면 Netlify → Logs → Functions → contact 의 `Resend Error` 확인). 테스트 문의임을 적어서 보내고, 실제로 보내기 전에 사용자에게 확인받을 것
+- [ ] 문의 폼 테스트 1건 → jonaskim@laicaicompany.com 에 들어오는지 (안 오면 Netlify → Logs → Functions → contact 의 `Resend Error` 확인). 테스트 문의임을 적어서 보내고, 실제로 보내기 전에 사용자에게 확인받을 것
 - [ ] 이전 캐시가 보이면 Ctrl+F5
 
 ## 5. 디자인 원칙 (수정할 때 지킬 것)

@@ -33,7 +33,7 @@
 
 3. 배포 전에 알아두실 것
 ------------------------
-- 문의 폼은 Formspree 없이 laicaicompany@gmail.com 으로 바로 들어옵니다.
+- 문의 폼은 Formspree 없이 jonaskim@laicaicompany.com 으로 바로 들어옵니다.
   기존 laicaicompany.net 과 같은 방식(Resend)이고, Netlify 환경변수도 같은 값을 씁니다.
 - site 폴더를 끌어다 놓는 배포는 문의 폼이 빠지므로 쓰지 마시고, 클로드코드에 "배포해 줘"라고 하세요.
 - 네이버 사이트 인증 코드, 로고, 공유 이미지(og-image)도 기존 것 그대로 옮겼습니다.

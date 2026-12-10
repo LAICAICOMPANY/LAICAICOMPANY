@@ -1,5 +1,5 @@
 // 홈페이지 문의 → Resend API로 메일 발송 (기존 laicaicompany.net 과 같은 구조·같은 환경변수)
-// Netlify 환경변수: RESEND_API_KEY, CONTACT_FROM_EMAIL(noreply@laicaicompany.net), CONTACT_TO_EMAIL(laicaicompany@gmail.com)
+// Netlify 환경변수: RESEND_API_KEY, CONTACT_FROM_EMAIL(noreply@laicaicompany.net), 문의 수신 주소는 아래 TO에 고정(2026-12-10~ jonaskim@laicaicompany.com, CONTACT_TO_EMAIL은 안 씀)
 const esc = (s) => s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 
 // 메일 본문 (메일 앱 호환: 표 레이아웃 + 인라인 스타일). 색은 홈페이지와 같음: 검정 / 흰색 / 회색 #8A8A86 / 인주색 #C8281E
@@ -45,9 +45,10 @@ export function renderHtml({ company, name, phone, email, interest, message }) {
 
 export default async (req) => {
   if (req.method !== "POST") return Response.json({ error: "Method Not Allowed" }, { status: 405 });
-  const { RESEND_API_KEY, CONTACT_FROM_EMAIL, CONTACT_TO_EMAIL } = process.env;
-  if (!RESEND_API_KEY || !CONTACT_FROM_EMAIL || !CONTACT_TO_EMAIL)
-    return Response.json({ error: "Netlify 환경 변수(RESEND_API_KEY, CONTACT_FROM_EMAIL, CONTACT_TO_EMAIL)가 설정되지 않았습니다." }, { status: 500 });
+  const { RESEND_API_KEY, CONTACT_FROM_EMAIL } = process.env;
+  const CONTACT_TO_EMAIL = "jonaskim@laicaicompany.com";
+  if (!RESEND_API_KEY || !CONTACT_FROM_EMAIL)
+    return Response.json({ error: "Netlify 환경 변수(RESEND_API_KEY, CONTACT_FROM_EMAIL)가 설정되지 않았습니다." }, { status: 500 });
 
   const f = await req.json().catch(() => ({}));
   if (f.honeypot) return Response.json({ success: true }); // 숨김칸이 채워졌으면 봇 → 성공인 척 무시
