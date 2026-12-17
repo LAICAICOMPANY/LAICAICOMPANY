@@ -387,7 +387,6 @@ function Contact() {
         <div className="text-white">
           <Title kr="프로젝트 문의" cn="Start a project" className="[&_span]:text-white/50" />
           <p className="mt-8 text-lg text-white/70">브랜드와 목표를 남겨주시면 담당 매니저가 1영업일 내 연락드립니다. 첫 상담과 진출 가능성 진단은 무료입니다.</p>
-          <p className="mt-8 text-white/60"><a href={`mailto:${CONFIG.email}`} className="underline-offset-4 hover:text-white hover:underline">{CONFIG.email}</a></p>
         </div>
 
         <div className="relative bg-paper p-7 md:p-10">
