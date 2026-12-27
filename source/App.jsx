@@ -50,7 +50,7 @@ const SERVICES = [
   { kr: "현지 제작 · 촬영 · 로케이션", cn: "Local production & locations", d: "현지 촬영팀 구성, 로케이션 섭외, 모델 캐스팅부터 촬영과 편집까지 진행합니다." },
   { kr: "법인 설립 · 현지 업무 대행", cn: "China setup & operations", d: "법인 개설, 행정, 현지 파트너 연결 등 중국 실무 전반." },
   { kr: "티몰 · 이커머스 입점 · 운영대행", cn: "Tmall & e-commerce", d: "티몰을 비롯한 중국 이커머스 입점 심사부터 상점 운영까지 대신 진행합니다." },
-  { kr: "Reddit 커뮤니티 마케팅", cn: "Reddit community marketing", d: "게시판 성격에 맞춘 Reddit 게시글과 댓글로 해외 고객에게 브랜드를 알립니다." },
+  { kr: "Reddit 커뮤니티 마케팅", cn: "Reddit community marketing", href: "/reddit/", d: "게시판 성격에 맞춘 Reddit 게시글과 댓글로 해외 고객에게 브랜드를 알립니다." },
 ];
 
 const CLIENTS = [
@@ -321,6 +321,15 @@ function Services() {
         <ul className="mt-14 border-t-2 border-ink">
           {SERVICES.map((s, i) => {
             const on = open === i;
+            // href 가 있는 서비스는 펼치지 않고 전용 페이지로 이동 (Reddit → /reddit/)
+            if (s.href) return (
+              <li key={s.kr} className="border-b border-ink/15">
+                <a href={s.href} className="group flex w-full flex-col gap-1 py-5 text-left md:flex-row md:items-baseline md:justify-between md:gap-6 md:py-8">
+                  <span className="text-xl font-bold group-hover:text-seal md:text-4xl">{s.kr} <span aria-hidden="true">↗</span></span>
+                  <span className="font-en text-sm font-medium text-mute md:text-lg">{s.cn}</span>
+                </a>
+              </li>
+            );
             return (
               <li key={s.kr} className="border-b border-ink/15">
                 <button onClick={() => setOpen(on ? -1 : i)} aria-expanded={on} className="flex w-full flex-col gap-1 py-5 text-left md:flex-row md:items-baseline md:justify-between md:gap-6 md:py-8">
