@@ -1,0 +1,558 @@
+<!doctype html>
+<html lang="ko" data-seg="beauty">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Reddit 커뮤니티 마케팅 | 라이차이컴퍼니</title>
+<meta name="description" content="해외 고객이 Reddit에서 우리 브랜드를 어떻게 이야기하는지, 경쟁사는 어떻게 하고 있는지 정리해 보내드립니다.">
+<link rel="canonical" href="https://laicaicompany.com/reddit/">
+<link rel="icon" type="image/png" href="/logo.png?v=2">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://laicaicompany.com/reddit/">
+<meta property="og:title" content="Reddit 커뮤니티 마케팅 | 라이차이컴퍼니">
+<meta property="og:description" content="우리 브랜드의 Reddit 현황과 경쟁사 활동을 정리해 보내드립니다.">
+<!-- Meta Pixel: 메인 홈페이지와 동일. 문의 접수 시 Lead -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1449018493425141');
+fbq('track','PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1449018493425141&ev=PageView&noscript=1"/></noscript>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
+<style>
+:root{
+  --navy:#0A1A4F; --navy-deep:#061136; --orange:#FF4500; --press:#D23A00;
+  --yellow:#FFC93C; --floor:#EDF1FA; --line:#CFD7EA; --ink:#0B1433; --soft:#53608A;
+  --pad:20px;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:"Pretendard Variable",Pretendard,"Apple SD Gothic Neo",sans-serif;color:var(--ink);background:#fff;word-break:keep-all;overflow-wrap:anywhere;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;padding:0;text-align:left}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+[hidden]{display:none!important}
+html[data-seg=beauty] .c, html[data-seg=clinic] .b{display:none!important}
+/* 가변 글꼴은 굵은 제목에서 획 끝에 턱이 보여 제목만 고정 굵기 글꼴 사용 */
+h1,h2,h3{font-family:Pretendard,"Apple SD Gothic Neo",sans-serif;letter-spacing:-.025em;text-wrap:balance}
+h2{font-size:29px;line-height:1.32;font-weight:800}
+.lead{margin-top:14px;color:var(--soft)}
+.src{margin-top:14px;font-size:13px;line-height:1.55;color:var(--soft)}
+
+/* 버튼 */
+.go{display:inline-flex;align-items:center;justify-content:center;background:var(--press);color:#fff;font-weight:700;font-size:17px;padding:0 24px;height:56px;border-radius:28px;text-decoration:none;white-space:nowrap}
+.go:hover{background:#B53100}
+
+/* 현관 */
+.hero{background:var(--navy);color:#fff;padding:18px var(--pad) 56px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:1180px;margin:0 auto}
+.mark{font-weight:900;font-size:21px;letter-spacing:-.05em;text-decoration:none}
+.seg{display:flex;background:var(--navy-deep);border-radius:20px;padding:3px}
+.seg button{font-size:14px;font-weight:600;padding:0 14px;height:38px;border-radius:19px;color:#B9C4E6}
+.seg button[aria-pressed=true]{background:#fff;color:var(--navy)}
+.hero-in{max-width:1180px;margin:52px auto 0}
+h1{font-size:35px;line-height:1.28;font-weight:800}
+.hero .lead{color:#C9D3F2;max-width:34em}
+.search{margin-top:28px;background:#fff;color:var(--ink);border-radius:26px;overflow:hidden;max-width:760px}
+.search-row{display:flex;align-items:center;gap:10px;padding:0 20px;height:66px}
+.search-row svg{flex:none;width:22px;height:22px;stroke:var(--soft)}
+.field{display:inline-grid;min-width:0;max-width:100%}
+.field::after{content:attr(data-v);visibility:hidden;white-space:pre;grid-area:1/1;font-size:20px;font-weight:600;padding-right:3px;overflow:hidden}
+.field input{grid-area:1/1;width:100%;min-width:0;border:0;outline:0;background:none;font-size:20px;font-weight:600;padding:0}
+.field input::placeholder{color:#7D88AB;opacity:1}
+.search-row:focus-within{box-shadow:inset 0 0 0 3px var(--orange);border-radius:26px}
+.tail{color:var(--press);font-size:20px;font-weight:700;overflow:hidden;white-space:nowrap;width:4em;border-right:2px solid transparent;animation:type .7s steps(6) .5s both}
+@keyframes type{from{width:0;border-color:var(--press)}99%{border-color:var(--press)}to{width:4em}}
+.sugs{list-style:none;padding:6px 0 10px;border-top:1px solid var(--line)}
+.sugs li{padding:8px 20px 8px 52px;font-size:16px;line-height:1.5;color:var(--soft)}
+.sugs b{color:var(--ink);font-weight:600}
+.search .go{width:calc(100% - 24px);margin:0 12px 12px;border-radius:18px}
+
+/* 집 구조: 왼쪽 길 안내 / 가운데 방 / 오른쪽 문의서 */
+.house{max-width:1180px;margin:0 auto;padding:0 var(--pad)}
+.path{position:sticky;top:0;z-index:5;background:#fff;margin:0 calc(var(--pad)*-1);padding:0 12px;display:flex;overflow-x:auto;scrollbar-width:none;border-bottom:1px solid var(--line)}
+.path::-webkit-scrollbar{display:none}
+.path a{flex:1 0 auto;text-align:center;text-decoration:none;font-size:15px;font-weight:600;color:var(--soft);padding:14px 10px 11px;border-bottom:3px solid transparent}
+.path a[aria-current]{color:var(--ink);border-color:var(--orange)}
+.sheet-side{display:none}
+.room{padding:64px 0 0;scroll-margin-top:40px}
+.rooms{padding-bottom:72px}
+
+/* 레딧 글 */
+.post{padding:20px 0;border-bottom:1px solid var(--line)}
+.posts{margin-top:18px}
+.meta{font-size:14px;color:var(--soft)}
+.meta b{color:var(--ink);font-weight:700}
+.post h3,.stage h3{font-size:19px;line-height:1.42;font-weight:700;margin-top:4px}
+.ko{margin-top:4px;font-size:16px;color:var(--soft)}
+.acts{display:flex;gap:8px;margin-top:12px}
+.acts span{display:inline-flex;align-items:center;gap:6px;background:var(--floor);height:32px;border-radius:16px;padding:0 13px;font-size:14px;font-weight:600}
+.acts svg{width:14px;height:14px}
+.mask{display:inline-block;background:var(--ink);color:#fff;border-radius:4px;padding:0 8px;font-size:.82em;line-height:1.6;white-space:nowrap}
+
+/* 담기: 방마다 문의서로 이어지는 문 */
+.asks{margin-top:28px;display:grid;gap:10px}
+.asks p{font-size:15px;color:var(--soft)}
+.ask{display:flex;align-items:center;gap:14px;width:100%;min-height:60px;padding:12px 16px;border:2px solid var(--line);border-radius:16px;font-weight:600;line-height:1.45;background:#fff;color:var(--ink)}
+.ask:hover{border-color:var(--navy)}
+.ask i{flex:none;width:28px;height:28px;border-radius:50%;background:var(--floor);position:relative}
+.ask i::before,.ask i::after{content:"";position:absolute;left:8px;top:13px;width:12px;height:2px;background:var(--navy);transition:transform .2s,width .2s,left .2s,top .2s}
+.ask i::after{transform:rotate(90deg)}
+.ask[aria-pressed=true]{border-color:var(--press);background:#FFF1EB}
+.ask[aria-pressed=true] i{background:var(--press)}
+.ask[aria-pressed=true] i::before{background:#fff;width:7px;left:7px;top:15px;transform:rotate(45deg)}
+.ask[aria-pressed=true] i::after{background:#fff;width:12px;left:10px;top:13px;transform:rotate(-50deg)}
+.next{display:inline-block;margin-top:22px;font-weight:700;text-underline-offset:5px;text-decoration-thickness:2px;text-decoration-color:var(--orange);padding:8px 0}
+
+/* 경쟁사 방 */
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:24px}
+.tabs button{min-height:52px;padding:8px 14px;border-radius:14px;background:var(--floor);font-weight:600;font-size:16px;line-height:1.35}
+.tabs button[aria-selected=true]{background:var(--navy);color:#fff}
+.stage{margin-top:12px;border:2px solid var(--navy);border-radius:20px;padding:22px 20px}
+.why{margin-top:18px;padding-left:16px;border-left:3px solid var(--orange)}
+
+/* 규칙 방 */
+.rules{background:var(--navy);color:#fff;border-radius:28px;margin:64px calc(var(--pad)*-1) 0;padding:48px var(--pad);scroll-margin-top:40px}
+.rules .lead,.rules .src{color:#C9D3F2}
+.duel{display:grid;gap:12px;margin-top:24px}
+.draft{position:relative;background:#fff;color:var(--ink);border-radius:18px;padding:20px;width:100%;border:3px solid transparent;display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch}
+.draft:not(:disabled):hover{border-color:var(--yellow)}
+.draft:disabled{cursor:default;color:var(--ink)}
+.draft strong{display:block;font-size:18px;line-height:1.42;margin-top:4px}
+.draft .body{display:block;font-size:15.5px;line-height:1.55;color:var(--soft);margin-top:6px}
+.draft .verdict{display:none;margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:15.5px;line-height:1.55}
+.draft .verdict b{display:block;font-size:17px}
+.judged .verdict{display:block}
+.judged .bad strong,.judged .bad .body{text-decoration:line-through;color:#6E7899}
+.judged .bad .verdict b{color:var(--press)}
+.judged .good{border-color:var(--yellow)}
+.rules .next{color:#fff}
+
+/* 일하는 방식 */
+.steps{list-style:none;padding:0;margin-top:26px;counter-reset:s}
+.steps li{counter-increment:s;position:relative;padding:0 0 26px 48px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--navy);color:#fff;font-weight:700;font-size:15px;display:grid;place-items:center;z-index:1}
+.steps li:not(:last-child)::after{content:"";position:absolute;left:14px;top:30px;bottom:0;width:2px;background:var(--line)}
+.steps b{display:block;font-size:18px;line-height:1.6}
+.steps span{color:var(--soft);font-size:16px;display:block}
+.terms{margin-top:14px;background:var(--floor);border-radius:20px;padding:8px 20px}
+.terms div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:15px 0}
+.terms div+div{border-top:1px solid var(--line)}
+.terms dt{color:var(--soft);font-size:16px}
+.terms dd{font-weight:800;font-size:19px;text-align:right;line-height:1.4}
+
+/* 질문 방 */
+.faq{margin-top:18px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;gap:14px;justify-content:space-between;align-items:center;padding:18px 0;font-weight:700;font-size:18px;line-height:1.45}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";flex:none;width:10px;height:10px;border-right:2px solid var(--soft);border-bottom:2px solid var(--soft);transform:rotate(45deg) translate(-3px,-3px);transition:transform .2s;margin-right:4px}
+.faq details[open] summary::after{transform:rotate(-135deg) translate(-3px,-3px)}
+.faq .a{margin:0 0 22px;padding-left:16px;border-left:3px solid var(--line);color:#33406B}
+
+/* 응접실: 문의서 */
+.desk{background:var(--floor);padding:56px var(--pad) 48px;scroll-margin-top:0}
+.desk-in{max-width:1180px;margin:0 auto;display:grid;gap:32px}
+.gets{list-style:none;padding:0;margin-top:22px}
+.gets li{padding:13px 0;border-top:1px solid var(--line)}
+.gets b{display:block}
+.gets span{color:var(--soft);font-size:16px;display:block}
+.sheet{background:#fff;border-radius:24px;padding:26px 20px}
+.sheet h3{font-size:22px;font-weight:800}
+.picked{list-style:none;padding:0;margin-top:14px;display:grid;gap:8px}
+.picked li{display:flex;justify-content:space-between;align-items:center;gap:8px;background:#FFF1EB;border-radius:12px;padding:4px 4px 4px 14px;font-size:15.5px;font-weight:600;line-height:1.4}
+.picked button{flex:none;width:44px;height:44px;font-size:14px;color:var(--soft);text-align:center}
+.empty{margin-top:12px;font-size:15.5px;color:var(--soft)}
+.f{display:block;margin-top:18px}
+.f>span{display:block;font-size:15px;font-weight:600;margin-bottom:6px}
+.f em{font-style:normal;font-weight:400;color:var(--soft)}
+.f input,.f textarea{width:100%;border:2px solid var(--line);border-radius:12px;padding:13px 14px;font-size:17px;background:#fff;display:block}
+.f textarea{resize:vertical;min-height:96px}
+.f input:focus,.f textarea:focus{outline:0;border-color:var(--navy)}
+.sheet .go{width:100%;margin-top:22px;height:60px;border-radius:18px;font-size:18px}
+.sheet .go:disabled{background:var(--soft)}
+/* 문의서 장바구니 */
+.cart{position:relative;flex:none;width:46px;height:46px;border-radius:50%;background:var(--press);color:#fff;display:grid;place-items:center}
+.cart svg{width:26px;height:26px}
+.badge{position:absolute;top:-5px;right:-6px;min-width:23px;height:23px;padding:0 6px;border-radius:12px;background:var(--yellow);color:var(--ink);font-style:normal;font-size:14px;font-weight:800;line-height:23px;text-align:center}
+.sheet h3.ct{display:flex;align-items:center;gap:13px;line-height:1.3}
+.basket{position:relative;margin-top:50px;border-radius:12px 12px 38px 38px;border-top:12px solid #C3CEE8;background:linear-gradient(var(--bg,#fff) calc(100% - 120px),transparent),repeating-linear-gradient(90deg,transparent 0 21px,rgba(10,26,79,.1) 21px 23px),var(--bg,#fff)}
+.basket::before{content:"";position:absolute;left:50%;bottom:calc(100% + 12px);width:44%;max-width:190px;height:44px;transform:translateX(-50%);border:8px solid #C3CEE8;border-bottom:0;border-radius:60px 60px 0 0}
+.fine{margin-top:12px;font-size:13.5px;line-height:1.55;color:var(--soft)}
+.err{margin-top:12px;color:#B53100;font-weight:600;font-size:15.5px}
+.done{padding:20px 0 8px}
+.done p{margin-top:10px}
+.foot{background:var(--navy-deep);color:#AEBADF;font-size:13.5px;line-height:1.7;padding:32px var(--pad) 120px}
+.foot div{max-width:1180px;margin:0 auto}
+.foot p+p{margin-top:8px}
+
+/* 휴대폰 아래 고정 바 */
+.bar{position:fixed;z-index:9;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:space-between;gap:12px;transition:transform .25s}
+.bar.off{transform:translateY(110%);visibility:hidden}
+.bar-cart{display:flex;align-items:center;gap:13px;min-width:0;text-decoration:none;font-size:13.5px;line-height:1.35;color:var(--soft)}
+.bar-cart b{display:block;color:var(--ink);font-size:15.5px}
+.bar .go{height:52px;font-size:16px;padding:0 18px}
+@media (max-width:359px){.bar .go{padding:0 13px}.bar-cart #countSub{display:none}.bar-cart{gap:10px}}
+.bump{animation:bump .35s}
+@keyframes bump{40%{transform:scale(1.18)}}
+
+@media (min-width:720px){
+  :root{--pad:32px}
+  h1{font-size:56px;line-height:1.2}
+  h2{font-size:38px}
+  .hero{padding-bottom:88px}.hero-in{margin-top:80px}
+  .search-row{height:84px;padding:0 28px}
+  .field input,.field::after,.tail{font-size:26px}
+  .sugs li{padding-left:60px;font-size:17px}
+  .search .go{width:auto;margin:0 16px 16px 28px}
+  .rules{margin-inline:0;padding:48px 36px}
+  .duel{grid-template-columns:1fr 1fr}
+  .stage{padding:30px 32px}
+  .sheet{padding:34px 36px}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+}
+@media (min-width:1080px){
+  h1{font-size:76px;line-height:1.16}
+  .search{max-width:none;margin-top:40px;display:grid;grid-template-columns:1fr auto;align-items:end}.search-row{grid-column:1/-1}.sugs{border-top:0;padding-bottom:18px}.search-row{border-bottom:1px solid var(--line)}
+  .search .go{height:64px;font-size:19px;padding:0 34px;margin:0 22px 22px}
+  .hero .lead{font-size:20px}
+  .house{max-width:1244px;display:grid;grid-template-columns:150px minmax(0,1fr) 280px;gap:0 52px}
+  .path{align-self:start;top:0;flex-direction:column;border:0;margin:0;padding:72px 0 0;overflow:visible}
+  .path a{flex:none;text-align:left;padding:10px 0 10px 18px;border-bottom:0;border-left:3px solid var(--line);font-size:16px}
+  .path a[aria-current]{border-color:var(--orange)}
+  .room{padding-top:88px;scroll-margin-top:-24px}.rules{margin-top:88px;scroll-margin-top:32px}
+  .rooms>.room:first-child{padding-top:72px}
+  .sheet-side{display:block;align-self:start;position:sticky;top:0;padding-top:72px}
+  .sheet-side .sheet{padding:20px 20px 26px;--bg:var(--floor)}
+  .sheet-side h3.ct{font-size:19px}
+  .sheet-side .picked li{background:#fff}
+  .sheet-side .go{font-size:16px;height:54px;margin-top:18px;padding:0 10px}
+  .tabs{grid-template-columns:repeat(4,1fr)}
+  .tabs button{font-size:15px;padding:8px 12px}
+  .bar{display:none}
+  .desk{padding-top:88px;padding-bottom:88px}
+  .desk-in{grid-template-columns:1fr 1.15fr;gap:72px;align-items:start}
+  .foot{padding-bottom:40px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="top">
+    <a class="mark" href="https://laicaicompany.com" aria-label="라이차이컴퍼니 홈페이지">laicai.</a>
+    <div class="seg" role="group" aria-label="업종 선택">
+      <button type="button" data-seg-btn="beauty" aria-pressed="true">뷰티 브랜드</button>
+      <button type="button" data-seg-btn="clinic" aria-pressed="false">병·의원</button>
+    </div>
+  </div>
+  <div class="hero-in">
+    <h1><span class="b">해외 고객은 사기 전에<br>Reddit에서 한 번 더 찾아봅니다</span><span class="c">해외 환자는 예약 전에<br>Reddit에서 한 번 더 찾아봅니다</span></h1>
+    <p class="lead"><span class="b">그때 우리 브랜드는 어떻게 보일까요? 브랜드명을 적어 주시면 Reddit 현황과 경쟁사 활동을 정리해 보내드립니다.</span><span class="c">그때 우리 병원은 어떻게 보일까요? 병원명을 적어 주시면 Reddit 현황과 경쟁 병원 활동을 정리해 보내드립니다.</span></p>
+    <form class="search" id="search">
+      <div class="search-row">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+        <label class="field" id="qwrap" data-v="브랜드명"><input id="q" size="1" autocomplete="organization" maxlength="40" placeholder="브랜드명" aria-label="브랜드명 또는 병원명"></label>
+        <span class="tail" aria-hidden="true">reddit</span>
+      </div>
+      <ul class="sugs" id="sugs" aria-label="해외 이용자가 검색하는 방식 예시"></ul>
+      <button class="go"><span class="b">우리 브랜드 현황 받기</span><span class="c">우리 병원 현황 받기</span></button>
+    </form>
+  </div>
+</header>
+
+<div class="house">
+  <nav class="path" aria-label="페이지 안내">
+    <a href="#now" aria-current="true">현황</a><a href="#rivals">경쟁사</a><a href="#rules">규칙</a><a href="#work">일하는 방식</a><a href="#faq">질문</a>
+  </nav>
+
+  <main class="rooms">
+    <section class="room" id="now">
+      <h2><span class="b">제품을 찾는 질문은<br>이미 올라와 있습니다</span><span class="c">병원을 고르는 질문은<br>이미 올라와 있습니다</span></h2>
+      <p class="lead"><span class="b">어떤 제품이 좋은지, 실제로 써 본 사람이 있는지 묻는 글입니다. 답으로 달린 이름이 다음 구매 후보가 됩니다.</span><span class="c">어디서 받았는지, 상담은 어땠는지 묻는 글입니다. 답으로 달린 이름이 다음 예약 후보가 됩니다.</span></p>
+      <div class="posts" id="posts"></div>
+      <p class="src"><span class="b">2026년 12월 21일~24일 Reddit 원문에서 확인한 글과 수치입니다.</span><span class="c">2026년 12월 18일 구글 검색으로 확인한 최근 1년 이내의 글입니다.</span> Reddit 주간 이용자는 5억 1,520만 명입니다(2026년 3분기 실적 발표).</p>
+      <div class="asks">
+        <p>궁금한 점을 누르면 내 문의서 장바구니에 담깁니다.</p>
+        <button type="button" class="ask b" data-ask="우리 브랜드는 Reddit에서 어떻게 보이나요?"><i></i>우리 브랜드는 Reddit에서 어떻게 보이나요?</button>
+        <button type="button" class="ask c" data-ask="우리 병원은 Reddit에서 어떻게 보이나요?"><i></i>우리 병원은 Reddit에서 어떻게 보이나요?</button>
+        <button type="button" class="ask b" data-ask="우리 제품에 맞는 커뮤니티는 어디인가요?"><i></i>우리 제품에 맞는 커뮤니티는 어디인가요?</button>
+        <button type="button" class="ask c" data-ask="우리 시술에 맞는 커뮤니티는 어디인가요?"><i></i>우리 시술에 맞는 커뮤니티는 어디인가요?</button>
+      </div>
+      <a class="next" href="#rivals">경쟁사는 어떻게 하고 있는지 보기</a>
+    </section>
+
+    <section class="room" id="rivals">
+      <h2>경쟁사 이름은<br>이런 글에서 오르내립니다</h2>
+      <p class="lead">가장 추천드리는 형식은 질문과 답변입니다. 실제로 궁금한 사람이 모이고, 답변이 다음 고객의 참고 자료가 됩니다. 유형을 눌러 보세요. 이름은 가렸습니다.</p>
+      <div class="tabs" role="tablist" aria-label="글 유형" id="tabs"></div>
+      <div class="stage" id="stage" role="tabpanel" tabindex="0"></div>
+      <p class="src">2026년 12월에 확인한 글입니다. 해당 업체가 직접 참여했는지는 글마다 다르며, 확인되지 않은 글도 있습니다.</p>
+      <div class="asks">
+        <button type="button" class="ask b" data-ask="경쟁 브랜드는 Reddit에서 무엇을 하고 있나요?"><i></i>경쟁 브랜드는 Reddit에서 무엇을 하고 있나요?</button>
+        <button type="button" class="ask c" data-ask="경쟁 병원은 Reddit에서 무엇을 하고 있나요?"><i></i>경쟁 병원은 Reddit에서 무엇을 하고 있나요?</button>
+      </div>
+      <a class="next" href="#rules">직접 올리면 왜 삭제되는지 보기</a>
+    </section>
+
+    <section class="rules" id="rules">
+      <h2>둘 중 하나는 삭제됩니다<br>어느 글일까요?</h2>
+      <p class="lead">삭제될 것 같은 글을 눌러 보세요.</p>
+      <div class="duel" id="duel">
+        <button type="button" class="draft bad" data-pick="bad">
+          <span class="meta">게시글 예시</span>
+          <strong class="b">BEST Korean serum ever!! 50% OFF this week only</strong><strong class="c">BEST clinic in Gangnam!! Foreigners welcome, 50% OFF</strong>
+          <span class="body b">Our serum is No.1 in Korea. Link in bio, don't miss it!</span><span class="body c">No.1 lifting in Korea. DM us now for a discount!</span>
+          <span class="verdict"><b>삭제되기 쉬운 글</b>할인과 링크를 앞세운 홍보 글입니다. 많은 서브레딧이 자기 홍보를 규칙으로 제한합니다. 활동 이력이 많은 계정으로 올려도 마찬가지입니다.</span>
+        </button>
+        <button type="button" class="draft good" data-pick="good">
+          <span class="meta">질문 글에 단 답변 예시</span>
+          <strong class="b">Q. Does a higher % on the label mean a better serum?</strong><strong class="c">Q. What should I ask before booking a lifting treatment on a short trip?</strong>
+          <span class="body b">A. Not always. I work at a Korean skincare brand, and here is how to read those labels, including on products we don't make.</span><span class="body c">A. I work at a clinic in Seoul. Ask who does the consult, how much downtime to plan before your flight, and what the final bill includes.</span>
+          <span class="verdict"><b>가장 추천드리는 질문과 답변형</b>누구인지 밝히고, 실제 질문에 필요한 정보로 답합니다. 규칙을 확인한 커뮤니티에 이런 원고를 올립니다.</span>
+        </button>
+      </div>
+      <p id="result" class="lead" role="status" hidden></p>
+      <div class="asks">
+        <button type="button" class="ask" data-ask="예전에 올린 글이 삭제된 적이 있습니다"><i></i>예전에 올린 글이 삭제된 적이 있습니다</button>
+      </div>
+      <a class="next" href="#work">라이차이와 일하는 방식 보기</a>
+    </section>
+
+    <section class="room" id="work">
+      <h2>조사부터 댓글 관리까지<br>한 팀이 직접 합니다</h2>
+      <p class="lead">해외에서부터 3년 넘게 Reddit을 운영해 온 실행사입니다. 재하청 없이, 단톡방에서 마케팅팀의 한 파트처럼 함께 움직입니다.</p>
+      <ol class="steps">
+        <li><b>현황 조사</b><span><span class="b">우리 브랜드와 경쟁 브랜드가 어디서, 어떻게 이야기되는지 확인합니다.</span><span class="c">우리 병원과 경쟁 병원이 어디서, 어떻게 이야기되는지 확인합니다.</span></span></li>
+        <li><b>커뮤니티 선정</b><span>서브레딧마다 다른 규칙과 분위기를 보고 들어갈 곳을 정합니다.</span></li>
+        <li><b>영문 원고 작성</b><span><span class="b">원고는 브랜드 확인을 거친 뒤에만 게시합니다.</span><span class="c">의료광고 기준을 확인하고, 병원 확인을 거친 뒤에만 게시합니다.</span></span></li>
+        <li><b>게시와 댓글 관리</b><span>게시 링크를 단톡방에 바로 공유하고, 달리는 질문을 살핍니다.</span></li>
+        <li><b>반응 공유</b><span>어떤 글과 질문이 반응을 얻었는지 정리해 다음 원고에 반영합니다.</span></li>
+      </ol>
+      <dl class="terms">
+        <div><dt>월 고정비</dt><dd>0원</dd></div>
+        <div><dt>계약기간</dt><dd>없음</dd></div>
+        <div><dt>원고 수정</dt><dd>횟수 제한 없음</dd></div>
+        <div><dt>글이 삭제되면</dt><dd>원고를 고쳐 다시 게시</dd></div>
+        <div><dt>경쟁사 활동 분석</dt><dd>함께 지원</dd></div>
+      </dl>
+      <div class="asks">
+        <button type="button" class="ask" data-ask="단가표를 받아보고 싶습니다"><i></i>단가표를 받아보고 싶습니다</button>
+        <button type="button" class="ask" data-ask="실제로 어떻게 진행되는지 설명을 듣고 싶습니다"><i></i>실제로 어떻게 진행되는지 설명을 듣고 싶습니다</button>
+      </div>
+      <a class="next" href="#faq">자주 받는 질문 보기</a>
+    </section>
+
+    <section class="room" id="faq">
+      <h2>문의 전에<br>많이 물어보시는 것들</h2>
+      <div class="faq">
+        <details open><summary>비용은 어떻게 계산하나요?</summary><p class="a">게시글과 댓글 건수로 계산합니다. 매달 나가는 고정비는 없습니다. 수량이 많으면 할인된 단가로 이용하실 수 있는 패키지도 있습니다. 자세한 단가표는 현황 정리와 함께 보내드립니다.</p></details>
+        <details><summary>올린 글이 삭제되면 어떻게 되나요?</summary><p class="a">정해진 기간 안에 삭제된 글은 추가 비용 없이 원고를 고쳐 다시 게시합니다. 자세한 기준은 단가표에 적혀 있습니다.<br><br>삭제 여부는 저희가 직접 확인하고, 단톡방에서 실시간으로 공유해 드립니다. 따로 챙겨 보지 않으셔도 됩니다.<br><br>함께 일하는 동안 저희 팀은 고객사의 Reddit 파트를 맡은 한 팀원이 되어 움직입니다.</p></details>
+        <details><summary>실제 사례를 볼 수 있나요?</summary><p class="a">고객사 보호를 위해 실제 사례를 그대로 보여드리지는 못합니다. 대신 문의나 미팅을 주신 분들께는 어떤 글을 어떤 순서로 올리고, 반응을 어떻게 관리하는지 충분히 납득하실 수 있도록 자세히 설명해 드립니다.</p></details>
+        <details class="c"><summary>해외 환자 유치에 도움이 되나요?</summary><p class="a">Reddit에는 지금도 한국 병원을 찾는 외국인 환자분들의 질문이 실시간으로 올라오고 있습니다. 어느 병원이 좋은지, 상담은 영어로 되는지, 비용과 회복 기간은 어느 정도인지 묻는 현실적인 질문들입니다.<br><br>예약 전에 Reddit의 글과 답변을 참고하는 분들도 많습니다. 그래서 이런 질문에 우리 병원의 정보가 답으로 남아 있는 것이 중요합니다.<br><br>환자 수를 미리 약속드리지는 않습니다. 대신 함께 일하기 전과 후의 변화를 한눈에 보실 수 있는 리포트로 정리해, 충분히 납득하실 수 있도록 설명해 드립니다.</p></details>
+        <details class="c"><summary>의료광고 기준은 괜찮은가요?</summary><p class="a">병원마다 가장 조심스러워하시는 부분이라 원고 단계부터 확인합니다. 치료 효과를 보장하거나 과장하는 표현, 다른 병원을 깎아내리는 표현은 쓰지 않습니다.<br><br>병원에서 지키시는 표현 기준이 있으면 그대로 반영합니다. 모든 원고는 병원에서 확인하고 승인하신 뒤에만 게시하며, 걱정되는 문장은 횟수 제한 없이 고쳐 드립니다.</p></details>
+        <details class="b"><summary>아마존이나 틱톡샵 매출에 도움이 되나요?</summary><p class="a">아마존이나 틱톡샵에서 제품을 본 고객이 구매 전에 찾아보는 곳에 브랜드 이야기를 쌓는 일입니다. 매출 숫자를 미리 약속드리지는 않지만, 무엇이 달라졌는지는 분명하게 보여드립니다.<br><br>Reddit은 홍보에 예민하고 규칙이 까다로워 마케팅 난이도가 높은 커뮤니티입니다. 그래서 이곳을 잘 아는 팀을 활용하시는 것이 중요합니다.<br><br>함께 일하기 전과 후의 변화는 한눈에 보실 수 있는 리포트로 정리해 드립니다. 자료를 같이 보며 충분히 납득하실 수 있도록 설명해 드리고, 함께 일해 보신 고객사의 90% 이상이 재계약으로 이어지고 있습니다.</p></details>
+        <details><summary>원고는 누가 작성하나요?</summary><p class="a">해외에서부터 3년 넘게 Reddit을 운영해 온 저희 팀이 외주 없이 직접 작성합니다. 지금까지 쓴 원고는 하나하나 세기 어려울 만큼 많습니다.<br><br>원고는 한 사람의 감이나 기준으로 쓰지 않습니다. 실제로 추천과 댓글이 많이 달렸던 글들을 모아 분석하고, 그 내용을 종합해 서브레딧 규칙에 맞게 작성합니다. 그래서 지금까지 원고 때문에 컴플레인을 받은 적은 단 한 번도 없습니다.<br><br>완성된 원고는 게시 전에 먼저 보여드리고, 내용은 한국어로 설명해 드립니다. 마음에 드실 때까지 횟수 제한 없이 수정해 드립니다.</p></details>
+      </div>
+      <a class="next" href="#contact">내 문의서 장바구니 확인하기</a>
+    </section>
+  </main>
+
+  <aside class="sheet-side" aria-label="내 문의서 장바구니">
+    <div class="sheet basket">
+      <h3 class="ct"><span class="cart" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 3.5h2.8l2.5 11.2h10.4l2.3-8H6.1"/><circle cx="9.3" cy="19.3" r="1.5" fill="currentColor"/><circle cx="16.7" cy="19.3" r="1.5" fill="currentColor"/></svg><i class="badge" data-badge hidden></i></span>내 문의서 장바구니</h3>
+      <p class="empty" data-name-line hidden></p>
+      <ul class="picked" data-picked></ul>
+      <p class="empty" data-empty>아직 비어 있습니다. 읽다가 궁금한 점을 누르면 하나씩 담깁니다.</p>
+      <a class="go" href="#contact"><span class="b">우리 브랜드 현황 받기</span><span class="c">우리 병원 현황 받기</span></a>
+    </div>
+  </aside>
+</div>
+
+<section class="desk" id="contact">
+  <div class="desk-in">
+    <div>
+      <h2 id="deskTitle"></h2>
+      <p class="lead">담당자가 직접 확인하고 1영업일 안에 이메일로 답장드립니다.</p>
+      <ul class="gets">
+        <li><b>Reddit 현황</b><span class="b">브랜드와 제품이 이야기되는 글, 또는 비어 있는 자리</span><span class="c">병원과 시술이 이야기되는 글, 또는 비어 있는 자리</span></li>
+        <li><b>경쟁사 활동</b><span>궁금한 경쟁사가 어디에서 어떻게 언급되는지</span></li>
+        <li><b>맞는 커뮤니티 목록</b><span>먼저 들어가면 좋은 서브레딧과 그 이유</span></li>
+      </ul>
+    </div>
+    <div class="sheet basket">
+      <form id="form">
+        <h3 class="ct"><span class="cart" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 3.5h2.8l2.5 11.2h10.4l2.3-8H6.1"/><circle cx="9.3" cy="19.3" r="1.5" fill="currentColor"/><circle cx="16.7" cy="19.3" r="1.5" fill="currentColor"/></svg><i class="badge" data-badge hidden></i></span>내 문의서 장바구니</h3>
+        <ul class="picked" data-picked></ul>
+        <p class="empty" data-empty>담은 질문이 없어도 괜찮습니다. 아래만 적어 주세요.</p>
+        <input name="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>
+        <div class="two">
+          <label class="f"><span class="b">회사·브랜드명</span><span class="c">병원명</span><input name="company" id="company" required maxlength="100" autocomplete="organization"></label>
+          <label class="f"><span>담당자 성함</span><input name="name" required maxlength="50" autocomplete="name"></label>
+          <label class="f"><span>연락처</span><input name="phone" type="tel" inputmode="tel" required maxlength="50" autocomplete="tel"></label>
+          <label class="f"><span>이메일</span><input name="email" type="email" required maxlength="100" autocomplete="email"></label>
+        </div>
+        <label class="f"><span>궁금한 경쟁사 <em>(선택)</em></span><input name="rival" maxlength="200"></label>
+        <label class="f"><span>더 하고 싶은 말씀 <em>(선택)</em></span><textarea name="note" maxlength="3000"></textarea></label>
+        <button class="go" id="send"><span class="b">우리 브랜드 현황 받기</span><span class="c">우리 병원 현황 받기</span></button>
+        <p class="err" id="err" role="alert" hidden>전송되지 않았습니다. 잠시 후 다시 누르시거나 jonaskim@laicaicompany.com 으로 메일 주세요.</p>
+        <p class="fine">보내주신 정보는 문의 답변에만 사용합니다. <a href="/privacy.html">개인정보 처리방침</a></p>
+      </form>
+      <div class="done" id="done" tabindex="-1" hidden>
+        <h3>현황 요청이 접수되었습니다</h3>
+        <p>1영업일 안에 남겨주신 이메일로 답장드립니다. 메일함을 꼭 확인해 주세요.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="foot"><div>
+  <p>주식회사 라이차이컴퍼니 / 대표 이제형 / <span style="white-space:nowrap">사업자등록번호 216-88-03745</span></p>
+  <p>Reddit은 Reddit, Inc.의 상표입니다. 라이차이컴퍼니는 Reddit, Inc.와 제휴 관계가 아닌 독립된 회사입니다.</p>
+</div></footer>
+
+<div class="bar" id="bar">
+  <a class="bar-cart" href="#contact"><span class="cart" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 3.5h2.8l2.5 11.2h10.4l2.3-8H6.1"/><circle cx="9.3" cy="19.3" r="1.5" fill="currentColor"/><circle cx="16.7" cy="19.3" r="1.5" fill="currentColor"/></svg><i class="badge" data-badge hidden></i></span><span><b>내 문의서 장바구니</b><span id="countSub">궁금한 점을 눌러 담으세요</span></span></a>
+  <a class="go" href="#contact">현황 받기</a>
+</div>
+
+<script>
+/* 메인 홈페이지와 같은 문의 함수로 전송하고 Lead 전환을 기록 */
+const LIVE = true, ENDPOINT = "/.netlify/functions/contact";
+const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const root = document.documentElement;
+const UP = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M8 2 2.5 8H6v6h4V8h3.5z"/></svg>';
+const acts = (up, cm) => `<div class="acts">${up ? `<span>${UP}추천 ${up}</span>` : ""}<span>댓글 ${cm}</span></div>`;
+
+const POSTS = {
+  beauty: [
+    ["r/beauty", "2026년 10월", "Can someone recommend a body lotion that just smells ... amazing??", "향이 정말 좋은 바디로션을 추천해 주세요", "356", "323"],
+    ["r/Sephora", "2024년 6월", "Which brand has the best pimple patches?", "여드름 패치는 어느 브랜드가 제일 좋나요?", "165", "322"],
+    ["r/KoreanBeauty", "2024년 4월", "Underrated Korean skincare brands", "덜 알려졌지만 좋은 한국 스킨케어 브랜드", "82", "100"]
+  ],
+  clinic: [
+    ["r/KoreaTravelBeauty", "최근 1년", "where to get ultherapy: recommendations?", "울쎄라, 어디서 받는 게 좋을까요?", "", "40개 이상"],
+    ["r/KoreaSeoulBeauty", "최근 1년", "Looking for a more luxe / personalized skin clinic in Seoul", "좀 더 개인 맞춤형인 서울 피부과를 찾습니다", "", "10개 이상"],
+    ["r/KoreaTravelBeauty", "최근 1년", "Sunday Dermatology Clinic Recommendations in Gangnam?", "일요일에 여는 강남 피부과를 추천해 주세요", "", "10개 이상"]
+  ]
+};
+const A = '<span class="mask">A 브랜드</span>', HA = '<span class="mask">A 병원</span>', HB = '<span class="mask">B 병원</span>';
+const TYPES = {
+  beauty: [
+    ["써 본 경험 묻기", "r/AsianBeauty", "2023년 12월", `What's your experience with the ${A} ...?`, "써 본 경험이 어떤가요?", "288", "406", "질문 하나에 사용 기간과 피부 타입을 적은 답변이 400개 넘게 달렸습니다. 제품을 고민하는 사람이 가장 먼저 읽는 형식입니다."],
+    ["솔직한 후기 요청", "r/AsianBeauty", "2024년 9월", `${A} Ampoule - honest reviews please`, "솔직한 후기를 부탁합니다", "233", "280", "광고가 아닌 실제 사용자의 답을 구하는 질문입니다. 2년이 지난 지금도 브랜드 이름을 검색하면 함께 나타납니다."],
+    ["정말 쓰는지 확인", "r/koreanskincare", "2025년 4월", `Are people actually using skincare from ${A}?`, "이 브랜드 제품, 실제로 쓰는 사람이 있나요?", "34", "41", "광고로 브랜드를 먼저 본 사람이 구매 전에 확인하는 질문입니다. 여기에 달린 답변이 첫인상을 정합니다."],
+    ["다시 써 본 후기", "r/AsianBeauty", "2026년 8월", `I was wrong about the ${A} ...`, "제가 잘못 알고 있었습니다", "872", "258", "처음엔 기대하지 않았던 제품을 다시 평가한 글입니다. 좋다는 의견과 자극이 있다는 의견이 함께 오가며 댓글이 길게 이어졌습니다."]
+  ],
+  clinic: [
+    ["병원 추천 질문", "r/SeoulPlasticSurgery", "약 1년 전", "The best facelift clinic in South Korea?", "한국에서 안면거상을 가장 잘하는 병원은 어디인가요?", "", "60개 이상", "병원 4곳을 상담한 뒤 영어 소통과 흉터를 기준으로 한 곳을 골랐다는 답변이 있습니다. 해외 환자가 무엇을 보고 결정하는지 드러납니다."],
+    ["두 병원 비교 질문", "r/KoreaSeoulBeauty", "최근 1년", `${HA} vs. ${HB} in Seoul for Ultherapy/Thermage`, "울쎄라·써마지, 두 병원 중 어디가 나을까요?", "", "20개 이상", "후보를 두 곳까지 좁힌 뒤 마지막 선택을 묻는 질문입니다. 이 단계의 답변에 이름이 오르는지가 중요합니다."],
+    ["시술별 병원 질문", "r/koreanskincare", "최근 1년", "Recommended Seoul Clinics for Thermage / Ultherapy", "써마지·울쎄라를 받기 좋은 서울 병원을 추천해 주세요", "", "", "받고 싶은 시술을 이미 정한 사람이 병원을 찾는 질문입니다. 시술 이름으로 검색하는 다음 환자도 같은 글을 보게 됩니다."],
+    ["가격 비교표", "r/K_beauty_insider", "최근 1년", "Comparing Ultherapy Prime 300-shot prices in Gangnam/Sinsa", "강남·신사 울쎄라 프라임 300샷 가격 비교", "", "10개 이상", "이용자가 병원 7곳의 가격을 한 표로 정리했습니다. 가격 정보가 병원 밖에서 먼저 돌고 있습니다."]
+  ]
+};
+const SUGS = {
+  beauty: [["", " review reddit"], ["is ", " legit"], ["", " vs ... which is better"]],
+  clinic: [["", " seoul review reddit"], ["is ", " good for foreigners"], ["", " vs ... which clinic"]]
+};
+
+let seg = "beauty", brand = "";
+const picks = new Set();
+const esc = s => s.replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+
+function drawSugs() {
+  const n = brand || (seg === "beauty" ? "브랜드명" : "병원명");
+  $("#sugs").innerHTML = SUGS[seg].map(([a, b]) => `<li>${a}<b>${esc(n)}</b>${b}</li>`).join("");
+  $("#qwrap").dataset.v = $("#q").value || $("#q").placeholder;
+}
+function drawType(i) {
+  const [, sub, when, t, ko, up, cm, why] = TYPES[seg][i];
+  $$("#tabs button").forEach((b, j) => { b.setAttribute("aria-selected", i === j); b.tabIndex = i === j ? 0 : -1; });
+  $("#stage").setAttribute("aria-labelledby", "t" + i);
+  $("#stage").innerHTML = `<p class="meta"><b>${sub}</b> ${when}</p><h3>${t}</h3><p class="ko">${ko}</p>${up || cm ? `<div class="acts">${up ? `<span>${UP}추천 ${up}</span>` : ""}${cm ? `<span>댓글 ${cm}</span>` : ""}</div>` : ""}<p class="why">${why}</p>`;
+}
+function drawSheet(bump) {
+  const list = [...picks];
+  $$("[data-picked]").forEach(ul => {
+    ul.innerHTML = list.map(p => `<li>${p}<button type="button" data-drop="${p}" aria-label="${p} 빼기">빼기</button></li>`).join("");
+    ul.hidden = !list.length;
+  });
+  $$("[data-empty]").forEach(e => e.hidden = !!list.length);
+  $$(".ask").forEach(b => b.setAttribute("aria-pressed", picks.has(b.dataset.ask)));
+  $$("[data-badge]").forEach(b => { b.hidden = !list.length; b.textContent = list.length; });
+  $("#countSub").textContent = list.length ? `궁금한 점 ${list.length}개 담음` : "궁금한 점을 눌러 담으세요";
+  if (bump) $$(".cart").forEach(c => { c.classList.remove("bump"); void c.offsetWidth; c.classList.add("bump"); });
+  const line = $("[data-name-line]"); line.hidden = !brand; line.textContent = brand;
+  $("#deskTitle").innerHTML = brand ? `${esc(brand)}의 Reddit 현황,<br>정리해서 보내드립니다` : `${seg === "beauty" ? "우리 브랜드" : "우리 병원"}의 Reddit 현황,<br>정리해서 보내드립니다`;
+}
+function setSeg(s) {
+  seg = s; root.dataset.seg = s;
+  $$("[data-seg-btn]").forEach(b => b.setAttribute("aria-pressed", b.dataset.segBtn === s));
+  $("#q").placeholder = s === "beauty" ? "브랜드명" : "병원명";
+  $("#posts").innerHTML = POSTS[s].map(([sub, when, t, ko, up, cm]) => `<article class="post"><p class="meta"><b>${sub}</b> ${when}</p><h3>${t}</h3><p class="ko">${ko}</p>${acts(up, cm)}</article>`).join("");
+  $("#tabs").innerHTML = TYPES[s].map((t, i) => `<button type="button" role="tab" id="t${i}" aria-controls="stage">${t[0]}</button>`).join("");
+  // 다른 업종 전용 질문은 문의서에서 뺌
+  $$(`.ask.${s === "beauty" ? "c" : "b"}`).forEach(b => picks.delete(b.dataset.ask));
+  $("#duel").classList.remove("judged"); $$("#duel button").forEach(b => b.disabled = false); $("#result").hidden = true;
+  drawType(0); drawSugs(); drawSheet();
+}
+function setBrand(v) { brand = v.trim(); drawSugs(); drawSheet(); }
+
+$$("[data-seg-btn]").forEach(b => b.onclick = () => setSeg(b.dataset.segBtn));
+$("#q").oninput = e => { setBrand(e.target.value); $("#company").value = brand; };
+$("#company").oninput = e => { $("#q").value = e.target.value; setBrand(e.target.value); };
+$("#search").onsubmit = e => {
+  e.preventDefault(); $("#contact").scrollIntoView();
+  const el = brand ? $("[name=name]") : $("#company"); el.focus({ preventScroll: true });
+};
+$("#tabs").onclick = e => { const i = $$("#tabs button").indexOf(e.target.closest("button")); if (i >= 0) drawType(i); };
+$("#tabs").onkeydown = e => {
+  const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (!d) return;
+  const b = $$("#tabs button"), i = (b.indexOf(document.activeElement) + d + b.length) % b.length; drawType(i); b[i].focus();
+};
+document.addEventListener("click", e => {
+  const a = e.target.closest(".ask"), d = e.target.closest("[data-drop]");
+  if (a) { const q = a.dataset.ask; const had = picks.delete(q); if (!had) picks.add(q); drawSheet(!had); }
+  if (d) { picks.delete(d.dataset.drop); drawSheet(); }
+});
+$("#duel").onclick = e => {
+  const b = e.target.closest("[data-pick]"); if (!b) return;
+  $("#duel").classList.add("judged"); $$("#duel button").forEach(x => x.disabled = true);
+  const r = $("#result"); r.hidden = false;
+  r.textContent = b.dataset.pick === "bad" ? "맞습니다. 계정이 아니라 규칙과 원고가 결과를 가릅니다." : "의외로 이 글은 남기 쉽습니다. 계정이 아니라 규칙과 원고가 결과를 가릅니다.";
+};
+$("#form").onsubmit = async e => {
+  e.preventDefault();
+  const f = Object.fromEntries(new FormData(e.target)), send = $("#send");
+  // 문의 함수는 정해진 칸만 받으므로 담은 질문과 경쟁사는 문의 내용에 합침
+  const message = [picks.size && "[궁금한 점]\n" + [...picks].map(p => "- " + p).join("\n"), f.rival && "[궁금한 경쟁사]\n" + f.rival, f.note && "[남긴 말씀]\n" + f.note].filter(Boolean).join("\n\n");
+  const body = { company: f.company, name: f.name, phone: f.phone, email: f.email, honeypot: f.honeypot, message, interest: `Reddit 커뮤니티, 레딧 랜딩(${seg === "beauty" ? "뷰티" : "병원"})` };
+  $("#err").hidden = true; send.disabled = true;
+  try {
+    if (LIVE) {
+      const r = await fetch(ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+      if (!r.ok) throw 0;
+      window.fbq && fbq("track", "Lead");
+    }
+    $("#form").hidden = true; $("#done").hidden = false; $("#done").focus();
+  } catch { $("#err").hidden = false; } finally { send.disabled = false; }
+};
+
+const links = $$(".path a");
+const rooms = links.map(a => $(a.hash));
+function here() {
+  let k = 0; rooms.forEach((r, i) => { if (r.getBoundingClientRect().top < innerHeight * .4) k = i; });
+  links.forEach((a, i) => { if (i === k) { if (!a.hasAttribute("aria-current")) { a.setAttribute("aria-current", "true"); if (innerWidth < 1080) a.parentNode.scrollTo({ left: a.offsetLeft - 80 }); } } else a.removeAttribute("aria-current"); });
+  const c = $("#contact").getBoundingClientRect().top;
+  $("#bar").classList.toggle("off", scrollY < 420 || c < innerHeight * .75);
+}
+addEventListener("scroll", here, { passive: true });
+
+// 광고별 주소: ?t=clinic(병원 캠페인) / ?t=beauty(뷰티 캠페인)
+setSeg(new URLSearchParams(location.search).get("t") === "clinic" ? "clinic" : "beauty"); here();
+</script>
+</body>
+</html>
